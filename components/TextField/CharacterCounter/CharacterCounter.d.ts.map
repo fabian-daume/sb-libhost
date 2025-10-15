@@ -1,0 +1,1 @@
+{"version":3,"file":"CharacterCounter.d.ts","sourceRoot":"","sources":["../../../src/components/TextField/CharacterCounter/CharacterCounter.tsx"],"names":[],"mappings":"AAKA,UAAU,qBAAqB;IAC7B,aAAa,EAAE,MAAM,CAAC;IACtB,SAAS,EAAE,MAAM,CAAC;IAClB,KAAK,EAAE,OAAO,CAAC;CAChB;AAED,QAAA,MAAM,gBAAgB,EAAE,KAAK,CAAC,EAAE,CAAC,qBAAqB,CAerD,CAAC;AAEF,eAAe,gBAAgB,CAAC"}
